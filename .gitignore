@@ -1,0 +1,18 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Environment & Secrets (keep .env.example)
+.env
+backend/.env
+
+# Go compiled binaries
+backend/server
+backend/main
+*.exe
+
+# macOS / Editor
+.DS_Store
+.vscode/
+.idea/
